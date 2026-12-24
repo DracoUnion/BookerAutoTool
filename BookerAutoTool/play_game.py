@@ -379,7 +379,7 @@ def play_game(args) -> None:
         return
 
     title = get_window_title(hwnd)
-    model = args.vmodel or args.model
+    model = args.oai_vmodel or args.oai_model
     if restore_if_minimized(hwnd):
         time.sleep(1)
 

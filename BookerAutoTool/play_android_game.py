@@ -301,7 +301,7 @@ def play_android_game(args) -> None:
 
     adbc = Adb(serial, adb=adb)
     device_desc = serial
-    model = args.vmodel or args.model
+    model = args.oai_vmodel or args.oai_model
 
     logger.info(f'设备：{device_desc} | 模型：{model} | 目标：{args.goal}')
 

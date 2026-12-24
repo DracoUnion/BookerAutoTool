@@ -456,7 +456,7 @@ def play_game_chrome(args) -> None:
         oai_logger.setLevel(logging.DEBUG)
 
     mcp = ChromeMcpClient(args.mcp, timeout=args.timeout)
-    model = args.vmodel or args.model
+    model = args.oai_vmodel or args.oai_model
     try:
         mcp.connect()
 
